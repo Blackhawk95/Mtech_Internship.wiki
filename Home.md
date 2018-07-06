@@ -1,6 +1,6 @@
 Welcome to the mini wiki about my Internship project!
 
-**Topic :** Malware  Detection  on  Android  using  Machine  Learning  on  chip
+**Topic :** _Malware  Detection  on  Android  using  Machine  Learning  on  chip_
 
 This project is a proof of concept of getting a simple NN implementation on FPGA and is in no means a perfect one.
 
