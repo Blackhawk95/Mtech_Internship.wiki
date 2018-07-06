@@ -1,6 +1,6 @@
 Welcome to the mini wiki about my Internship project!
 
-This project is a proof of concept of getting a NN implementation on FPGA and is in no means a perfect one.
+This project is a proof of concept of getting a simple NN implementation on FPGA and is in no means a perfect one.
 
 Initially using 161 permissions provided by ADROIT dataset resulted in some form of overfitting ,which was overcome by reducing no of permission to 21 (22 was suggested by the paper, but dataset only had 21 of them). 
 
