@@ -1,22 +1,21 @@
 Welcome to the mini wiki about my Internship project!
 
-
-
-# Documentation, Results and Observations
+This project is a proof of concept of getting a NN implementation on FPGA and is in no means a perfect one.
 
 Initially using 161 permissions provided by ADROIT dataset resulted in some form of overfitting ,which was overcome by reducing no of permission to 21 (22 was suggested by the paper, but dataset only had 21 of them). 
 
 
-Base code and understaning of a neural-network for NN.py is from https://databoys.github.io/Feedforward/ 
+Base code and understanding of a neural-network for NN.py is from [here](https://databoys.github.io/Feedforward/ )
+
+This projects is made using Vivado 2016.2 Design Suite.
 
 ## Dataset Used :
-*For training and testing* : ADROIT dataset ( 8057 benignware samples and 3417 malware samples (skewed dataset) )
+*For training and testing* : ADROIT [dataset]( https://github.com/alexMyG/ADROIT ) ( 8057 benignware samples and 3417 malware samples (skewed dataset) )
 
-                           https://github.com/alexMyG/ADROIT 
 
-*For Independent testing* : Smaller dataset from Kaggle { 199 benignware and 198 malware }
+*For Independent testing* : Smaller [dataset](https://www.kaggle.com/xwolf12/datasetandroidpermissions/home) from Kaggle { 199 benignware and 198 malware }
 
-                          https://www.kaggle.com/xwolf12/datasetandroidpermissions/home
+                          
                           
                           
 **Attributes choosen as per SigPID paper ( suggested by my friend )**: 
@@ -33,7 +32,7 @@ A simple Neural Network with an input layer(21 input nodes),1 hidden layer(51 hi
 
 Obtained after training with ADROIT dataset on test data with train_data:test_data split of 70:30 is *89.59%*
 
-Obtained after testing with Kaggle dataset- 77/198 malwares where detected and 173/199 benignwares where detected correctly, leading to an accuracy of *62.97%*
+Obtained after testing with Kaggle dataset- 77/198 malwares where detected and 173/199 benignwares where detected correctly, leading to an accuracy of *62.97%*. Using this dataset, precision and recall was found to be very less, around 0.747 and 0.388 respectively. 
 
 
 ## Table representing computational Improvements
