@@ -47,6 +47,9 @@ Custom IP | 53.79 | 100 Mhz |0.238 W
 
 
 # References
+{A significant paper}
+Aung, Z. and Zaw, W., 2013. Permission-based android malware detection. International Journal of Scientific & Technology Research, 2(3), pp.228-234.
+
 {Significant permission selection}
 Sun, L., Li, Z., Yan, Q., Srisa-an, W., & Pan, Y. (2016, October). SigPID: significant permission identification for android malware detection. In Malicious and Unwanted Software (MALWARE), 2016 11th International Conference on (pp. 1-8). IEEE.
 
